@@ -1,5 +1,7 @@
 # Intune ODC Collector
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 A standalone Windows GUI tool that collects **Intune One Data Collector (ODC)** diagnostic logs for Microsoft Support — no Python or runtime dependency required.
 
 > Rewrite of [markstan/IntuneOneDataCollector](https://github.com/markstan/IntuneOneDataCollector) in C# (.NET 8 WPF) as a single distributable `.exe`.
